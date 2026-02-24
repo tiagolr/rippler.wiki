@@ -1,10 +1,4 @@
-# Intro
-
-**Rippler** is a physical modeling synthesizer, specifically based on modal synthesis, it produces sounds by tuning banks of resonators to individual frequencies, amplitudes and decay. When a sound excites these resonators they ring and interact over time, creating timbres different from subtractive and additive synthesizers.
-
-At its core, **Rippler** uses different techniques like modal synthesis, digital waveguides and bi-directional energy transfer between the resonators. It also provides a sophisticated modulation system and parameters to shape sounds or create completely new ones.
-
-# Overview
+## Overview
 
 ![](https://raw.githubusercontent.com/tiagolr/rippler/refs/heads/main/doc/manual/modules.png)
 
