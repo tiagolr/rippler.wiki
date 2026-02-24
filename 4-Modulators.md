@@ -1,4 +1,4 @@
-# Modulation
+## Modulation
 
 There are several different modulators, from envelopes to LFOs to random generators, after-touch, mod-wheel, all can be used to modulate most every parameter including the modulation amount itself.
 
